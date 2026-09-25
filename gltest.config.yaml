@@ -1,0 +1,21 @@
+networks:
+  default: localnet
+
+  localnet:
+    url: "http://localhost:4000/api"
+    leader_only: false
+    # Test account must be supplied via:
+    #   1. EVIDENCE_VAULT_TEST_KEY env var (hex private key), OR
+    #   2. the "accounts:" list below (one hex private key per line)
+    # Example (DO NOT COMMIT REAL KEYS):
+    # accounts:
+    #   - "${EVIDENCE_VAULT_TEST_KEY}"
+
+  studionet:
+    url: "https://studio.genlayer.com/api"
+    leader_only: false
+    # Same as above — supply via env var, not committed keys.
+
+paths:
+  contracts: "contracts"
+  artifacts: "artifacts"
