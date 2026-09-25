@@ -253,4 +253,3 @@ This is the short version for reviewers:
 
 ## Author
 
-Built for the GenLayer Agent Tank hackathon. Contract-only submission.
